@@ -202,7 +202,7 @@ B.E. Computer Science Student \| Aspiring AI Engineer
 
 -   **LinkedIn:**
     [Piyush Sharma](www.linkedin.com/in/ziux06)
--   **GitHub:** [Piyush](ziux-06)
+-   **GitHub:** [ziux_06](https://github.com/)
 
 ------------------------------------------------------------------------
 
