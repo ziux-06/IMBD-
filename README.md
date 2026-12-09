@@ -201,8 +201,8 @@ Through this project, I learned:
 B.E. Computer Science Student \| Aspiring AI Engineer
 
 -   **LinkedIn:**
-    [linkedin.com/in/piyushsharma-ai](https://www.linkedin.com/in/piyushsharma-ai)
--   **GitHub:** [yourusername](https://github.com/yourusername)
+    [Piyush Sharma](www.linkedin.com/in/ziux06)
+-   **GitHub:** [Piyush](ziux-06)
 
 ------------------------------------------------------------------------
 
